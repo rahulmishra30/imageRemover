@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html elements</title>
+    <style>
+        div{
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body style="background-color: #414141; color:white">
+    
+    <center><h2>IMAGE REMOVER</h2></center>
+    <div>
+   <ul id="images">
+    <li><img width="=200px" height="200px" id="photoshop0" src="https://images.pexels.com/photos/1037992/pexels-photo-1037992.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt=""></li>
+    <li><img width="=200px" height="200px" id="photoshop"    src="https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt=""></li>
+    <li><img width="=200px" height="200px"  id="photoshop1"  src="https://images.pexels.com/photos/1054289/pexels-photo-1054289.jpeg?auto=compress&cs=tinysrgb&w=800&lazy=load" alt=""></li>
+    <li><img width="=200px"  height="200px" id="photoshop2"  src="https://images.pexels.com/photos/1054289/pexels-photo-1054289.jpeg?auto=compress&cs=tinysrgb&w=800&lazy=load" alt=""></li>
+    <li><img width="=200px" height="200px"  id="photoshop3"  src="https://images.pexels.com/photos/17489383/pexels-photo-17489383/free-photo-of-a-view-of-a-snowy-mountain-with-clouds.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt=""></li>
+    <li><a style="color:aliceblue" href="https://google.com" id="google">google</a></li>
+  </ul>
+    </div>
+</body>
+<script>
+  document.querySelector('#images').addEventListener('click',function(e){
+    console.log(e.target.tagName);
+     if(e.target.tagName==='IMG'){
+     let removeIt=e.target.parentNode;
+    //removeIt.remove();    or
+    removeIt.parentNode.removeChild(removeIt);
+     }
+  },false)
+</script>
+</html>
